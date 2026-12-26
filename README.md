@@ -1,0 +1,5 @@
+I worked on this project because I wanted to explore how machine learning could be used to better understand heart disease through clinical data. I was particularly interested in finding out whether information such as age, sex, blood pressure, cholesterol levels and other clinical characteristics could help distinguish individuals with and without heart disease.
+
+To investigate this, I tested three machine learning algorithms: Logistic Regression, K-Nearest Neighbors and Random Forest. I compared their performance and worked on improving the models through hyperparameter optimization. Logistic Regression performed best, achieving a cross-validation ROC-AUC of 0.8972 and a test ROC-AUC of 0.9275.
+
+Beyond the results, this project gave me an opportunity to put my Python and machine learning knowledge into practice. It also helped me better understand how computational approaches can be applied to biomedical research and how data analysis can contribute to our understanding of health-related problems.
