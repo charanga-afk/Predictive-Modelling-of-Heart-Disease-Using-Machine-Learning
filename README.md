@@ -38,68 +38,6 @@ The project uses the Cleveland Heart Disease dataset, available through the UCI 
 
 The notebook expects a CSV file named heart_cleveland.csv containing 13 predictor variables and the target variable condition.
 
-Variable
-
-Description
-
-age
-
-Age in years
-
-sex
-
-Sex (0 = female; 1 = male)
-
-cp
-
-Chest-pain type
-
-trestbps
-
-Resting blood pressure
-
-chol
-
-Serum cholesterol
-
-fbs
-
-Fasting blood sugar indicator
-
-restecg
-
-Resting electrocardiographic result
-
-thalach
-
-Maximum heart rate achieved
-
-exang
-
-Exercise-induced angina
-
-oldpeak
-
-Exercise-induced ST depression
-
-slope
-
-Slope of the peak exercise ST segment
-
-ca
-
-Number of major vessels visualized by fluoroscopy
-
-thal
-
-Thalassemia-related coded category
-
-condition
-
-Target: 0 = no disease; 1 = disease
-
-Dataset setup: The dataset file is not included in this repository. Download the appropriate Cleveland data file from UCI, prepare it as heart_cleveland.csv, and place it in the data/ directory. Check that its column names match those expected by the notebook before running the analysis.
-
 5. Exploratory Data Analysis
 
 The notebook examines:
